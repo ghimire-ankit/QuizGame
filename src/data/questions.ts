@@ -298,5 +298,118 @@ export const QUESTIONS: Question[] = [
         category: 'Geography',
         difficulty: 'hard',
         explanation: 'The Bering Strait connects the Pacific and Arctic oceans, separating Russia (Asia) from Alaska (North America) at their closest point.'
+    },
+
+    // --- MEDICINE (MBBS 1st & 2nd Year) ---
+    // Easy
+    {
+        id: 'med_easy_1',
+        question: 'What is the normal pacemaker of the human heart?',
+        options: ['AV Node', 'SA Node', 'Purkinje Fibers', 'Bundle of His'],
+        correctAnswerIndex: 1,
+        category: 'Medicine',
+        difficulty: 'easy',
+        explanation: 'The SA (Sinoatrial) node is the primary pacemaker of the heart, located in the right atrium, initiating cardiac impulses at a rate of 60-100 beats per minute.'
+    },
+    {
+        id: 'med_easy_2',
+        question: 'Which nerve is also known as the "musician\'s nerve" because it controls fine finger movements?',
+        options: ['Radial nerve', 'Ulnar nerve', 'Median nerve', 'Axillary nerve'],
+        correctAnswerIndex: 1,
+        category: 'Medicine',
+        difficulty: 'easy',
+        explanation: 'The ulnar nerve supplies the intrinsic muscles of the hand, which are vital for fine, skilled movements like playing a musical instrument.'
+    },
+    {
+        id: 'med_easy_3',
+        question: 'Which vitamin is a coenzyme precursor for FAD and FMN?',
+        options: ['Thiamine (B1)', 'Riboflavin (B2)', 'Niacin (B3)', 'Pyridoxine (B6)'],
+        correctAnswerIndex: 1,
+        category: 'Medicine',
+        difficulty: 'easy',
+        explanation: 'Riboflavin (Vitamin B2) is converted in the body into the coenzymes FAD (flavin adenine dinucleotide) and FMN (flavin mononucleotide), crucial for oxidation-reduction reactions.'
+    },
+    {
+        id: 'med_easy_4',
+        question: 'Which cell organelle is responsible for the synthesis of lipids and steroid hormones?',
+        options: ['Rough Endoplasmic Reticulum', 'Smooth Endoplasmic Reticulum', 'Golgi Apparatus', 'Lysosome'],
+        correctAnswerIndex: 1,
+        category: 'Medicine',
+        difficulty: 'easy',
+        explanation: 'The Smooth ER is involved in lipid synthesis and detoxifying drugs, whereas the Rough ER is studded with ribosomes and synthesizes proteins.'
+    },
+    // Medium
+    {
+        id: 'med_med_1',
+        question: 'Which muscle is the primary generator to extend the knee joint?',
+        options: ['Biceps femoris', 'Rectus femoris', 'Gastrocnemius', 'Sartorius'],
+        correctAnswerIndex: 1,
+        category: 'Medicine',
+        difficulty: 'medium',
+        explanation: 'The Rectus femoris, as part of the quadriceps femoris group, acts to extend the leg at the knee joint and flex the thigh at the hip joint.'
+    },
+    {
+        id: 'med_med_2',
+        question: 'What type of hypersensitivity reaction is tuberculosis skin testing (Mantoux test)?',
+        options: ['Type I (Immediate)', 'Type II (Cytotoxic)', 'Type III (Immune complex)', 'Type IV (Delayed-type)'],
+        correctAnswerIndex: 3,
+        category: 'Medicine',
+        difficulty: 'medium',
+        explanation: 'The Mantoux skin test relies on Type IV (cell-mediated, delayed-type) hypersensitivity, which takes 48-72 hours to manifest an induration.'
+    },
+    {
+        id: 'med_med_3',
+        question: 'The rate-limiting enzyme of Glycolysis is:',
+        options: ['Hexokinase', 'Phosphofructokinase-1 (PFK-1)', 'Pyruvate Kinase', 'Phosphoglycerate Kinase'],
+        correctAnswerIndex: 1,
+        category: 'Medicine',
+        difficulty: 'medium',
+        explanation: 'PFK-1 catalyzes the conversion of fructose-6-phosphate to fructose-1,6-bisphosphate, which is the primary rate-limiting and committed step of Glycolysis.'
+    },
+    {
+        id: 'med_med_4',
+        question: 'A 1st-year MBBS student learns that G-protein coupled receptors have how many transmembrane segments?',
+        options: ['One', 'Five', 'Seven', 'Twelve'],
+        correctAnswerIndex: 2,
+        category: 'Medicine',
+        difficulty: 'medium',
+        explanation: 'GPCRs (G-Protein Coupled Receptors) are also called serpentine receptors because they span the cell membrane 7 times.'
+    },
+    // Hard
+    {
+        id: 'med_hard_1',
+        question: 'In the posterior cranial fossa, which structure passes through the internal acoustic meatus along with the vestibulocochlear nerve (CN VIII)?',
+        options: ['Abducens nerve (CN VI)', 'Facial nerve (CN VII)', 'Glossopharyngeal nerve (CN IX)', 'Vagus nerve (CN X)'],
+        correctAnswerIndex: 1,
+        category: 'Medicine',
+        difficulty: 'hard',
+        explanation: 'The internal acoustic meatus transmits the facial nerve (CN VII), vestibulocochlear nerve (CN VIII), and the labyrinthine artery.'
+    },
+    {
+        id: 'med_hard_2',
+        question: 'Which renal clearance value is commonly used to estimate the renal plasma flow (RPF)?',
+        options: ['Inulin', 'Para-aminohippuric acid (PAH)', 'Creatinine', 'Urea'],
+        correctAnswerIndex: 1,
+        category: 'Medicine',
+        difficulty: 'hard',
+        explanation: 'PAH clearance is used to measure Effective Renal Plasma Flow (ERPF) because it is filtered and actively secreted, achieving nearly a 90% extraction ratio.'
+    },
+    {
+        id: 'med_hard_3',
+        question: 'In cell injury, what is the nuclear change characterized by condensation of chromatin and shrinkage of the nucleus called?',
+        options: ['Karyolysis', 'Pyknosis', 'Karyorrhexis', 'Apoptosis'],
+        correctAnswerIndex: 1,
+        category: 'Medicine',
+        difficulty: 'hard',
+        explanation: 'Pyknosis is nuclear shrinkage and increased basophilia. Karyorrhexis is nuclear fragmentation, and Karyolysis is dissolution of the chromatin.'
+    },
+    {
+        id: 'med_hard_4',
+        question: 'Which of the following is the mechanism of action of Digoxin in treating heart failure?',
+        options: ['Inhibition of Na+/K+ ATPase pump', 'Activation of beta-1 adrenergic receptors', 'Blocking of calcium channels', 'Inhibition of phosphodiesterase-3'],
+        correctAnswerIndex: 0,
+        category: 'Medicine',
+        difficulty: 'hard',
+        explanation: 'Digoxin inhibits the Na+/K+ ATPase pump, which increases intracellular sodium and secondary calcium accumulation via the Na+/Ca2+ exchanger, enhancing force of contraction (positive inotropy).'
     }
 ];
